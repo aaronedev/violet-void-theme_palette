@@ -1,0 +1,41 @@
+{
+  "name": "@aaronedev/violet-void-palette",
+  "version": "1.0.0",
+  "description": "Violet Void color palette - shared colors for the theme ecosystem",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./css": "./dist/colors.css",
+    "./scss": "./dist/colors.scss",
+    "./json": "./dist/colors.json"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "colors",
+    "palette",
+    "theme",
+    "violet",
+    "void",
+    "design-system"
+  ],
+  "author": "aaronedev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aaronedev/violet-void-theme_palette.git"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "violet-void",
+  "backgrounds": {
+    "bg": "#050505",
+    "bgDark": "#0e0e0e",
+    "bgHighlight": "#191919",
+    "bgSelection": "#0f0f0f"
+  },
+  "foregrounds": {
+    "fg": "#f0f0f5",
+    "fgDark": "#303030",
+    "fgMuted": "#414141",
+    "fgComment": "#4c4c4c"
+  },
+  "accents": {
+    "red": "#ff1a67",
+    "redBright": "#ff004b",
+    "green": "#42ff97",
+    "greenBright": "#42ffad",
+    "blue": "#29adff",
+    "blueBright": "#c7b8ff",
+    "cyan": "#00a8a4",
+    "cyanBright": "#00fff9",
+    "magenta": "#fd007f",
+    "magentaBright": "#fd0098",
+    "purple": "#7c60d1",
+    "purpleBright": "#fd7cff",
+    "orange": "#ff7c7e",
+    "yellow": "#ffd93d"
+  }
+}
